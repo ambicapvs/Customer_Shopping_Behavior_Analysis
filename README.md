@@ -119,7 +119,7 @@ An interactive dashboard was built in Power BI to present the findings visually.
 
 **Dashboard features:**
 
-- KPI cards: total customers, total revenue, average purchase amount, average rating
+- KPI cards: total customers, total revenue, average purchase amount, average rating.
 - Revenue and sales by category
 - Customer breakdown by gender and age group
 - Subscription status analysis
@@ -134,12 +134,19 @@ An interactive dashboard was built in Power BI to present the findings visually.
 > ✏️ some important findings from the analysis are:
 
 -Men bring in 68% of revenue ($157,890), but women spend slightly more per order ($60.25 vs $59.54).
+
 -Discounts only go to men. Women never got one.
+
 -Subscribers spend about the same as non-subscribers ($59.49 vs $59.87).
+
 -Discounted orders are slightly smaller ($59.28 vs $60.13).
+
 -Only 2% of customers are Loyal (50+ purchases). 80% are Returning.
+
 -Repeat buyers subscribe more often (27.6% vs 22.4%).
+
 -Gloves, Sandals and Boots have the highest ratings. Shirts, Jeans and Blouses have the lowest.
+
 -Best-sellers are Blouse, Pants, Jewelry, Sandals and Jacket.
 
 ---
@@ -149,10 +156,15 @@ An interactive dashboard was built in Power BI to present the findings visually.
 > ✏️Recommendations based on your insights.
 
 -Test discounts with female customers.
+
 -Rework subscription perks so they encourage bigger orders.
+
 -Reduce discounts on Hat, Sneakers and Coat, which sell at a discount about half the time.
+
 -Add loyalty rewards to move Returning customers to Loyal.
+
 -Offer subscriptions after a customer's 5th purchase.
+
 -Improve quality and descriptions for low-rated clothing.
 ---
 
