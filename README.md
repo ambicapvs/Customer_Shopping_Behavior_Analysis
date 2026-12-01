@@ -131,23 +131,29 @@ An interactive dashboard was built in Power BI to present the findings visually.
 
 ## 💡 Key Insights
 
-> ✏️ Replace these with your actual findings.
+> ✏️ some important findings from the analysis are:
 
-- [Insight 1, e.g. which category brings in the most revenue]
-- [Insight 2, e.g. which age group or gender spends the most]
-- [Insight 3, e.g. how subscribers' spending compares to non-subscribers]
-- [Insight 4, e.g. seasonal trends in purchases]
+-Men bring in 68% of revenue ($157,890), but women spend slightly more per order ($60.25 vs $59.54).
+-Discounts only go to men. Women never got one.
+-Subscribers spend about the same as non-subscribers ($59.49 vs $59.87).
+-Discounted orders are slightly smaller ($59.28 vs $60.13).
+-Only 2% of customers are Loyal (50+ purchases). 80% are Returning.
+-Repeat buyers subscribe more often (27.6% vs 22.4%).
+-Gloves, Sandals and Boots have the highest ratings. Shirts, Jeans and Blouses have the lowest.
+-Best-sellers are Blouse, Pants, Jewelry, Sandals and Jacket.
 
 ---
 
 ## ✅ Recommendations
 
-> ✏️ Replace these with recommendations based on your insights.
+> ✏️Recommendations based on your insights.
 
-- [Recommendation 1]
-- [Recommendation 2]
-- [Recommendation 3]
-
+-Test discounts with female customers.
+-Rework subscription perks so they encourage bigger orders.
+-Reduce discounts on Hat, Sneakers and Coat, which sell at a discount about half the time.
+-Add loyalty rewards to move Returning customers to Loyal.
+-Offer subscriptions after a customer's 5th purchase.
+-Improve quality and descriptions for low-rated clothing.
 ---
 
 ## 🚀 How to Run This Project
@@ -178,10 +184,10 @@ An interactive dashboard was built in Power BI to present the findings visually.
 
 ## 👤 Author
 
-**[Your Name]**
-- LinkedIn: [your-linkedin-url]
-- GitHub: [your-github-url]
-- Email: [your-email]
+Ambica Mokarala
+- LinkedIn: [your-linkedin-url]](https://www.linkedin.com/in/ambicamokarala/)
+- GitHub: [your-github-url]](https://github.com/ambicapvs)
+- Email: ambicapvs@gmail.com
 
 ---
 
