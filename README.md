@@ -198,7 +198,7 @@ An interactive dashboard was built in Power BI to present the findings visually.
 
 Ambica Mokarala
 - LinkedIn: https://www.linkedin.com/in/ambicamokarala/
-- GitHub: (https://github.com/ambicapvs)
+- GitHub: https://github.com/ambicapvs
 - Email: ambicapvs@gmail.com
 
 ---
