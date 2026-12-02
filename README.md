@@ -197,7 +197,7 @@ An interactive dashboard was built in Power BI to present the findings visually.
 ## 👤 Author
 
 Ambica Mokarala
-- LinkedIn: (https://www.linkedin.com/in/ambicamokarala/)
+- LinkedIn: https://www.linkedin.com/in/ambicamokarala/
 - GitHub: (https://github.com/ambicapvs)
 - Email: ambicapvs@gmail.com
 
